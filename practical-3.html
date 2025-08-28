@@ -25,7 +25,12 @@
       gap: 15px;
       padding: 20px;
       margin: 0%;
-      
+      animation: smoothBG 4s ease-in-out infinite alternate;
+    }
+    @keyframes smoothBG {
+      0%   { background-color: rgb(121, 130, 253); }
+      50%  { background-color: rgb(250, 115, 247); }
+      100% { background-color: rgb(255, 255, 112); }
     }
 
   </style>
@@ -39,7 +44,7 @@
     <h4 style="color: black;">🪄Move the cursor to the image to see the magic!🪄</h4> 
   </header>
 
-  <section class="gallery" style="background-color: wheat;">
+  <section class="gallery">
     <img src="C:\Users\lahan\OneDrive\Desktop\VAISH\practicals WT\Practical3\photos\imagethree.png" alt="Image 3">
      <img src="C:\Users\lahan\OneDrive\Desktop\VAISH\practicals WT\Practical3\photos\imagesix.png" alt="Image 6">
      <img src="C:\Users\lahan\OneDrive\Desktop\VAISH\practicals WT\Practical3\photos\imagenine.png" alt="Image 9">
